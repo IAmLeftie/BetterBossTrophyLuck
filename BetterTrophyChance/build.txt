@@ -1,0 +1,3 @@
+displayName = Better Boss Trophy Luck
+author = Leftie
+version = 1.0

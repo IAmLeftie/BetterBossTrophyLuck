@@ -1,0 +1,11 @@
+Configs: {
+	Config: {
+		DisplayName: Config
+		Headers.Core: Core
+
+		KillsBeforeGuaranteedDrop: {
+			Label: Kills Before Guaranteed Drop
+			Tooltip: ""
+		}
+	}
+}
