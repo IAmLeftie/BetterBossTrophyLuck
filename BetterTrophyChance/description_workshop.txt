@@ -1,5 +1,5 @@
 Makes boss trophies for vanilla bosses which have them guaranteed drops after they have been defeated a configurable amount of times in a world (default 3). This mod is not retroactive and will only count kills while the mod is installed and enabled. Should be multiplayer-safe, but I haven't tested it, so use at your own risk.
 
-I have no plans at the moment to add support for modded bosses, but you are welcome to use my code to make your own versions.
+I have no plans at the moment to add support for modded bosses, but [url=https://github.com/IAmLeftie/BetterBossTrophyLuck]you are welcome to use my code to make your own versions.[/url]
 
 Why? Because I fought Queen Bee 16 times in a row and didn't get a single one.
